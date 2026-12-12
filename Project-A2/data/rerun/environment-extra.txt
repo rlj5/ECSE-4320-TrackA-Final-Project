@@ -1,0 +1,16 @@
+Fri Dec 11 21:32:39 EST 2026
+cpu MHz		: 1996.201
+cpu MHz		: 1996.201
+cpu MHz		: 1996.201
+cpu MHz		: 1996.201
+cpu MHz		: 1996.201
+cpu MHz		: 1996.201
+cpu MHz		: 1996.201
+cpu MHz		: 1996.201
+cpufreq not exposed
+cpufreq not exposed
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       569Mi       6.5Gi       4.1Mi       563Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
+16
+Windows power mode used: Best performance / plugged in: yes

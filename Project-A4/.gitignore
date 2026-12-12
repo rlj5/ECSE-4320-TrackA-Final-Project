@@ -1,0 +1,7 @@
+bench
+bench-tsan
+bench-debug
+__pycache__/
+data/quick/
+plots/quick/
+

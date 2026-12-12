@@ -1,0 +1,6 @@
+bench
+bench-sanitize
+__pycache__/
+data/quick/
+plots/quick/
+

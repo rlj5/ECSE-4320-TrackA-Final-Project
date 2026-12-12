@@ -1,0 +1,4 @@
+Three-iteration reference: 11177516664432764457
+Pilot checksum on both CPUs: 14602585177807916677
+Pilot seconds on CPU 2: 1.00722453
+Pilot seconds on CPU 4: 1.041387747

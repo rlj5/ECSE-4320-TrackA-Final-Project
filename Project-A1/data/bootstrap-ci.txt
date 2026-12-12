@@ -1,0 +1,16 @@
+[all 10 rounds] n per condition = 10
+  same-core slowdown (%)        +1.78  95% CI [-12.85, +3.55]
+  different-core slowdown (%)   +3.13  95% CI [+1.27, +18.90]
+  interaction (pp)              -1.35  95% CI [-21.58, +0.96]
+  IQR different/busy: 97.6 ms
+  IQR different/idle: 11.6 ms
+  IQR      same/busy: 7.1 ms
+  IQR      same/idle: 16.4 ms
+[rounds 3-10 (post hoc warm-up exclusion)] n per condition = 8
+  same-core slowdown (%)        +1.71  95% CI [+0.67, +2.84]
+  different-core slowdown (%)   +2.67  95% CI [+1.12, +8.26]
+  interaction (pp)              -0.96  95% CI [-6.39, +1.10]
+  IQR different/busy: 22.2 ms
+  IQR different/idle: 10.6 ms
+  IQR      same/busy: 7.5 ms
+  IQR      same/idle: 7.9 ms

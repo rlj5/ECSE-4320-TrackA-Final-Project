@@ -1,0 +1,12 @@
+global threads=1 ops_per_worker=25000 seed=17: Stress passed
+global threads=1 ops_per_worker=25000 seed=29: Stress passed
+global threads=1 ops_per_worker=25000 seed=43: Stress passed
+global threads=8 ops_per_worker=25000 seed=17: Stress passed
+global threads=8 ops_per_worker=25000 seed=29: Stress passed
+global threads=8 ops_per_worker=25000 seed=43: Stress passed
+striped threads=1 ops_per_worker=25000 seed=17: Stress passed
+striped threads=1 ops_per_worker=25000 seed=29: Stress passed
+striped threads=1 ops_per_worker=25000 seed=43: Stress passed
+striped threads=8 ops_per_worker=25000 seed=17: Stress passed
+striped threads=8 ops_per_worker=25000 seed=29: Stress passed
+striped threads=8 ops_per_worker=25000 seed=43: Stress passed

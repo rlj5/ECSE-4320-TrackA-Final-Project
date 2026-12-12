@@ -1,0 +1,4 @@
+Same-core slowdown: 1.78%
+Different-core slowdown: 3.13%
+Interaction: -1.35 percentage points
+Different-core idle runtime versus same-core idle runtime: +0.54%

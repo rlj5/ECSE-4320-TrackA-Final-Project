@@ -1,0 +1,26 @@
+Paired CSR/dense runtime ratio (<1: CSR faster); 95% bootstrap CI of the median over paired trials
+  m   pattern  density_pct  n  median_ratio  ci_lo  ci_hi  csr_faster
+256 clustered       50.000 10         0.499  0.459  0.531          10
+256 clustered       59.961 10         0.590  0.532  0.643           9
+256 clustered       70.020 10         0.750  0.718  0.838          10
+256 clustered       79.980 10         0.871  0.776  0.926           9
+256 clustered       90.039 10         0.990  0.938  1.047           5
+256 clustered      100.000 10         1.101  1.006  1.198           2
+256   uniform       50.000 10         0.458  0.430  0.508          10
+256   uniform       59.961 10         0.634  0.614  0.681          10
+256   uniform       70.020 10         0.736  0.716  0.792          10
+256   uniform       79.980 10         0.837  0.795  0.909          10
+256   uniform       90.039 10         0.857  0.761  0.935           9
+256   uniform      100.000 10         1.101  1.040  1.232           1
+512 clustered       50.000 10         0.440  0.420  0.455          10
+512 clustered       59.961 10         0.570  0.553  0.583          10
+512 clustered       69.922 10         0.699  0.679  0.738           9
+512 clustered       80.078 10         0.833  0.801  0.891          10
+512 clustered       90.039 10         0.993  0.947  1.016           5
+512 clustered      100.000 10         1.056  1.026  1.073           2
+512   uniform       50.000 10         0.511  0.475  0.539          10
+512   uniform       59.961 10         0.637  0.585  0.669          10
+512   uniform       69.922 10         0.717  0.652  0.744          10
+512   uniform       80.078 10         0.861  0.811  0.992           8
+512   uniform       90.039 10         0.972  0.929  1.000           8
+512   uniform      100.000 10         1.082  0.974  1.125           2

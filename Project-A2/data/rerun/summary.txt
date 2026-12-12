@@ -1,0 +1,41 @@
+Reference BLAS sgemm (OpenBLAS), 15 reps per row; GFLOP/s = 2MKN/time
+                           median    min    max
+m   k     n   threads_env                      
+128 32768 512 1             104.9   99.3  109.0
+              2             187.4  115.3  201.2
+              4             314.4  279.0  331.9
+              8             332.9  300.6  359.4
+256 1024  384 1             116.9   94.5  121.5
+              2             210.1  127.3  215.9
+              4             352.5  199.4  383.6
+              8             350.4  310.8  387.1
+512 512   512 1             119.0  101.8  121.2
+              2             211.7   89.4  227.2
+              4             375.7  158.3  411.3
+              8             374.3  254.1  439.5
+
+512x512x512 at 9.96% density (ms): threads, project dense SIMD, BLAS dense, project CSR SIMD
+  1: dense 25.883  BLAS 2.256  CSR 2.570   BLAS/dense speedup 11.5x   CSR/BLAS time 1.14
+  8: dense 4.060  BLAS 0.717  CSR 0.438   BLAS/dense speedup 5.7x   CSR/BLAS time 0.61
+
+Eight-thread density at which project CSR (uniform) equals BLAS dense time; log-log interpolation between sampled densities.
+  Range uses the fastest and slowest of the 15 BLAS repetitions; the middle value uses the median.
+  512x512x512: median-BLAS 18.6%   fastest-BLAS 15.9%   slowest-BLAS 27.4%
+  256x1024x384: median-BLAS 16.6%   fastest-BLAS 14.1%   slowest-BLAS 20.0%
+
+Triad bandwidth rerun, 30 reps per thread count (GB/s)
+         median    min    max
+threads                      
+1         15.59  14.50  16.81
+2         18.59  17.00  19.83
+4         16.30  14.72  16.99
+8         15.55  14.88  16.74
+
+Same case (512^3, 9.96%, 8 threads, SIMD) in 10 separate invocations x 5 reps; per-invocation medians (ms)
+inv         0      1      2      3      4      5      6      7      8      9
+kernel                                                                      
+csr     0.333  0.378  0.242  0.259  0.322  0.336  0.359  0.257  0.322  0.354
+dense   4.430  3.727  2.887  2.511  4.063  3.751  3.778  2.825  3.763  2.655
+  dense: invocation medians 2.511-4.430 ms (max/min 1.76x); overall median 3.688 ms
+  csr: invocation medians 0.242-0.378 ms (max/min 1.56x); overall median 0.328 ms
+  dense/CSR ratio per invocation: 7.5-13.3
